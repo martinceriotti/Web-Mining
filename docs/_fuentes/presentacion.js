@@ -658,7 +658,7 @@ const rgb = (h) => [0, 2, 4].map((i) => parseInt(h.substr(i, 2), 16));
   s = pagina("Qué encontramos", "Clima mediático y dólar", "¿Se pone más negativa la agenda cuando sube el dólar?",
     `% de notas negativas y dólar blue, día por día (${cl.length} días). Dos gráficos alineados, un solo calendario.`,
     `Arriba, el porcentaje de notas negativas de cada día; abajo, el dólar blue (venta) del mismo día. Son ${cl.length} días con datos completos. ` +
-    `La correlación entre las dos series es r = ${dec(r)}, pero con tan pocos días eso no se distingue del azar, y el blue casi no se movió (entre $${fmt(Math.min(...blues))} y $${fmt(Math.max(...blues))} en 30 días). ` +
+    `La correlación entre las dos series es r = ${dec(r)}, pero con tan pocos días eso no se distingue del azar, y el blue casi no se movió (entre $${fmt(Math.min(...blues))} y $${fmt(Math.max(...blues))} en ${D.ret || 14} días). ` +
     "Conclusión honesta: con estos datos no podemos afirmar ninguna relación. El tablero acumula la serie; con meses de datos se podrá probar.");
   const lay = { x: 0.01, y: 0.12, w: 0.98, h: 0.76 };
   const comun = { catAxisLabelColor: HEX.tinta, catAxisLabelFontFace: "+mn-lt", catAxisLabelFontSize: 11, catAxisLineShow: false, catGridLine: { style: "none" }, valAxisHidden: true, valGridLine: { style: "none" },
@@ -678,7 +678,7 @@ const rgb = (h) => [0, 2, 4].map((i) => parseInt(h.substr(i, 2), 16));
   vFilete(s, 9.5, 2.75, 6.85);
   cabezaColumna(s, 9.75, 2.7, W - M - 9.75, "Lo que se puede decir");
   T(s, "r = " + dec(r), { x: 9.75, y: 3.1, w: 3.0, h: 1.0, fontFace: F.titular, bold: true, fontSize: 60, color: HEX.rojo, valign: "bottom" });
-  T(s, `con ${cl.length} días: no se distingue del azar. Y el blue casi no se movió: entre $${fmt(Math.min(...blues))} y $${fmt(Math.max(...blues))} en 30 días.`, { x: 9.75, y: 4.15, w: W - M - 9.75, h: 1.3, fontSize: 15 });
+  T(s, `con ${cl.length} días: no se distingue del azar. Y el blue casi no se movió: entre $${fmt(Math.min(...blues))} y $${fmt(Math.max(...blues))} en ${D.ret || 14} días.`, { x: 9.75, y: 4.15, w: W - M - 9.75, h: 1.3, fontSize: 15 });
   hFilete(s, 9.75, 5.5, W - M - 9.75);
   T(s, "No afirmamos correlación. La serie se sigue acumulando: con meses de datos se podrá probar.", { x: 9.75, y: 5.62, w: W - M - 9.75, h: 1.2, fontSize: 15, italic: true });
 

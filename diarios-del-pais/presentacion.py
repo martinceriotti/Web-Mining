@@ -51,11 +51,12 @@ def generar(DB, F, pag, AGG, HEALTH, CAL, tpl_path, out_path, now):
     scr = DB.execute("SELECT SUM(intentos), SUM(ok), SUM(bajada), SUM(ld), SUM(robots) FROM scraping").fetchone()
     tono = dict(DB.execute("SELECT COALESCE(NULLIF(tono_manual,''),tono_auto), COUNT(*) FROM items GROUP BY 1").fetchall())
 
+    R = AGG.get("ret", 14)   # dias que guarda la base = ultimo periodo de build.PERIODOS
     med = {}
     for m, v in (AGG.get("med") or {}).items():
         p = v["p"]
         med[m] = {"r": v["r"], "tp": v["tp"], "p": {"1": {"n": p[1]["n"], "t": p[1]["t"]}, "7": {"n": p[7]["n"], "t": p[7]["t"], "en": p[7]["en"]},
-                                                     "30": {"n": p[30]["n"], "t": p[30]["t"]}}}
+                                                     "ret": {"n": p[R]["n"], "t": p[R]["t"]}}}
     ner = AGG.get("ner") or {}
     figs = [f for f in ner.get("fig", []) if not f["dic"] and f["n24"] > 0]
     figs = sorted(figs, key=lambda f: (-(f["nueva"] and not f["dep"]), -f["n24"]))[:6]
@@ -64,7 +65,7 @@ def generar(DB, F, pag, AGG, HEALTH, CAL, tpl_path, out_path, now):
     P = {
         "now": now, "run": HEALTH["run"], "total_db": HEALTH["total_db"], "corridas": HEALTH["corridas"],
         "medios": meds, "temas": temas, "ents": ents, "rasgos": rasgos, "D": D,
-        "agg": {"dn": AGG["dn"], "dneg": AGG["dneg"], "hoy": AGG["hoy"], "tema": AGG["tema"], "horas": horas, "med": med,
+        "agg": {"dn": AGG["dn"], "dneg": AGG["dneg"], "hoy": AGG["hoy"], "tema": AGG["tema"], "horas": horas, "med": med, "ret": R,
                 "sens": AGG.get("sens", []), "aut": AGG.get("aut", [])[:5], "ej_al": [r[:3] for r in AGG.get("ej_al", [])[:6]],
                 "ej_cb": [r[:3] for r in AGG.get("ej_cb", [])[:8]], "scr": AGG.get("scr", []), "prog": AGG.get("prog"),
                 "dolar": AGG.get("dolar", {}), "ner": {"fig": [{k: f[k] for k in ("n", "n24", "m24", "nueva", "dep", "ej")} for f in figs], "hist": ner.get("hist", 0)}},

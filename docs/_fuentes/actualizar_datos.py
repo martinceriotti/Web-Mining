@@ -24,6 +24,8 @@ from datetime import datetime, timedelta
 BASE_URL = "https://miguegarrone-blip.github.io/Web-Mining/"
 AQUI = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(AQUI))
+# dias que guarda la base: se toma de build.py para no desalinearse
+RET = int(re.search(r"^RETENCION_DIAS\s*=\s*(\d+)", open(os.path.join(REPO, "diarios-del-pais", "build.py"), encoding="utf-8").read(), re.M).group(1))
 TONO = "COALESCE(NULLIF(tono_manual,''),tono_auto)"
 
 # Comparacion de los 8 modelos de tono (340 titulares etiquetados a mano, validacion cruzada de 5 pliegues).
@@ -213,7 +215,8 @@ def main():
         FROM items WHERE pub_ms>0 GROUP BY d HAVING COUNT(*)>=1000 ORDER BY d""").fetchall()
     blue = dict(H.execute("SELECT fecha, venta FROM dolar WHERE casa='blue' ORDER BY fecha"))
     hoy = datetime.now().strftime("%Y-%m-%d")
-    D["dolar_blue"] = [[f, v] for f, v in sorted(blue.items()) if f >= (datetime.now() - timedelta(days=30)).strftime("%Y-%m-%d")]
+    D["dolar_blue"] = [[f, v] for f, v in sorted(blue.items()) if f >= (datetime.now() - timedelta(days=RET)).strftime("%Y-%m-%d")]
+    D["ret"] = RET
     clima = [{"dia": d, "n": n, "neg": p, "blue": blue.get(d)} for d, n, p in dias if d != hoy and blue.get(d)]
     D["clima"] = clima
     xs, ys = [c["neg"] for c in clima], [c["blue"] for c in clima]

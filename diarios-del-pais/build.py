@@ -290,11 +290,11 @@ for h_, m_, r_, tp_, t_, u_, ur_, ms_, b_, tg_, en_, sa_, sm_ in DB.execute("""S
     pag.append(x)
 
 # ---------- notas parecidas: embeddings de oraciones (titulo + bajada), ver semantica.py ----------
-# se guardan en la columna emb (float16) solo para las notas de los ultimos 7 dias que no lo tienen; las mas viejas se vacian
+# se guardan en la columna emb (float16) solo para las notas de las ultimas 50 h que no lo tienen; las mas viejas se vacian
 # para que la base no crezca. Con los de la pagina: 5 vecinos de otros medios (x["sim"] = [indice, similitud%, ...]) y emb.bin
 # (el indice es la posicion en pag, que es la misma que en D del tablero: pag ya va ordenada por ts y el sort de JS es estable)
 import semantica
-TOPE_EMB = 6000         # notas por corrida que pasan por el modelo (la primera corrida llena los 7 dias; despues son ~200-400)
+TOPE_EMB = 6000         # notas por corrida que pasan por el modelo (la primera corrida llena las 50 h; despues son ~200-400)
 if "emb" not in cols: DB.execute("ALTER TABLE items ADD COLUMN emb BLOB")
 lim_emb = ahora_ms - 50 * 3600 * 1000           # solo hacen falta para las notas de la pagina (48 h)
 DB.execute("UPDATE items SET emb=NULL WHERE emb IS NOT NULL AND pub_ms<?", (lim_emb,))
@@ -397,7 +397,7 @@ if ner.disponible() or DB.execute("SELECT 1 FROM items WHERE ner IS NOT NULL LIM
 
 # ---------- por medio y periodo (pestaña Analisis: filtros de periodo, agenda y tono por medio) ----------
 # MED[medio] = {r: alcance, tp: tipo, p: {dias: {n, t: [neg, neu, pos] esperados, tg: {tema: notas}}}}
-PERIODOS = (1, 2, 7, 30)
+PERIODOS = (1, 2, 7, RETENCION_DIAS)   # el ultimo periodo es toda la base
 MED = {m: {"r": F[m][0], "tp": F[m][1], "p": {d: {"n": 0, "t": [0.0, 0.0, 0.0], "tg": {}, "en": {}} for d in PERIODOS}} for m in F}
 for m, ms, tg, en, sa, sm in rows:
     if m not in MED or ms > ahora_ms: continue
@@ -438,6 +438,7 @@ DOL = {}
 for f_, c_, v_ in DB.execute("SELECT fecha, casa, venta FROM dolar WHERE fecha >= ? ORDER BY fecha", ((datetime.now() - timedelta(days=RETENCION_DIAS)).strftime("%Y-%m-%d"),)):
     DOL.setdefault(f_, {})[c_] = v_
 AGG["dolar"] = DOL
+AGG["ret"] = RETENCION_DIAS   # dias que guarda la base (lo usan el tablero y la presentacion)
 
 # ---------- como titula cada medio (todo el historico) ----------
 # alarma: de los titulos negativos con bajada, cuantos tienen una bajada que NO es negativa (el titulo exagera el hecho)

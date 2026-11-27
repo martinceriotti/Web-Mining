@@ -37,7 +37,7 @@ En vez de etiquetar titulares al azar, se etiquetan los que el modelo combinado 
   `bert_t`/`bert_b` (probabilidades de XLM-RoBERTa) y `ner` (entidades detectadas por spaCy, "A|B").
 - `salud`: estado de cada feed en cada corrida. `scraping`: resultado del scraping de notas por medio.
 - `dolar`: cotizacion diaria del dolar blue y oficial (argentinadatos.com y dolarapi.com), para cruzar con el tono.
-- `cuarentena`: notas descartadas por validacion (7 dias). `meta`: huellas de los modelos vigentes.
+- `cuarentena`: notas descartadas por validacion (3 dias). `meta`: huellas de los modelos vigentes.
 
 ## En la nube (GitHub Actions + GitHub Pages)
 

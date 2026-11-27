@@ -409,7 +409,7 @@ tp.forEach(k=>{hm.appendChild(mk("div","lab",k));const mm=Math.max(1,...sh.map(d
 /* ---- Clima mediatico y dolar: dos graficos con el mismo eje de dias (nunca dos escalas en un mismo grafico) ---- */
 {const DOL=AGG.dolar||{},host=$("t-dol"),sum=$("t-dol-sum");
  const full=Object.keys(AGG.dn).filter(d=>AGG.dn[d]>=50&&d!==AGG.hoy).sort();
- const dias=Object.keys(DOL).filter(d=>DOL[d].blue).sort().slice(-30);   // ultimos 30 dias con cotizacion
+ const dias=Object.keys(DOL).filter(d=>DOL[d].blue).sort();   // todos los dias de la base con cotizacion
  if(!dias.length){host.appendChild(mk("p","note","Sin datos del dólar todavía."))}else{
   const NS="http://www.w3.org/2000/svg",W=760,L=44,R=12,H1=110,H2=110,G=34,H=H1+G+H2+22,x=i=>L+(dias.length<2?0:i/(dias.length-1)*(W-L-R));
   const neg=dias.map(d=>full.includes(d)?AGG.dneg[d]/AGG.dn[d]*100:null),blue=dias.map(d=>DOL[d].blue);
@@ -599,7 +599,7 @@ pintarX();
  R.forEach(([m,i,o,b,l,rb])=>{const w=mk("div","srow");w.append(mk("span","dot "+(o/i>=.8?"s-p":o/i>=.4?"s-0":"s-n")),mk("span","",m),mk("span","v",i),mk("span","v",pct(o/i)),mk("span","v",o?pct(b/o):"-"),mk("span","v",o?pct(l/o):"-"),mk("span","v",rb));t.appendChild(w)})}}}
 
 /* ---- Análisis: filtros comunes, agenda (mapa de calor), tono divergente, ficha de medio y carrera de temas ---- */
-{const MED=AGG.med||{},PER=[[1,"24 h"],[2,"48 h"],[7,"7 días"],[30,"30 días"]],TOP=10;
+{const MED=AGG.med||{},PER=[[1,"24 h"],[2,"48 h"],[7,"7 días"],[__RETENCION__,"__RETENCION__ días"]],TOP=10;
 const fx={alc:"",tipo:"",per:2,ord:"n",q:""},todos={heat:false,sent:false};
 const quieto=matchMedia("(prefers-reduced-motion: reduce)").matches;
 $("a-tnote").textContent="El tono mide si la noticia es buena o mala, no la postura del medio. Un modelo que combina palabras clave con BERT (XLM-RoBERTa), entrenado con __MUESTRA__ notas clasificadas a mano, acierta cerca de un __AGREE__% (medido con notas que no vio al entrenar). Los porcentajes son estimados (≈): se corrigen según los errores conocidos del modelo. Pasá el mouse por una fila para ver el detalle.";

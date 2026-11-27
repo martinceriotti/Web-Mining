@@ -1,898 +1,878 @@
 {
- "generado": "2026-11-06 16:49",
+ "generado": "2026-11-27 15:04",
  "tot": {
-  "notas": 84040,
+  "notas": 83661,
   "medios": 46,
-  "analizadas": 84036,
-  "con_bajada": 66956,
-  "ld": 80929,
-  "firmadas": 25382,
-  "desde": "2026-10-24",
-  "hasta": "2026-11-06",
-  "corridas": 626,
+  "analizadas": 83647,
+  "con_bajada": 65791,
+  "ld": 80435,
+  "firmadas": 25543,
+  "desde": "2026-11-13",
+  "hasta": "2026-11-27",
+  "corridas": 683,
   "medios_rss": 17,
   "medios_gn": 29,
-  "notas_gn": 29243
+  "notas_gn": 27663
  },
  "scrap": {
-  "pedidos": 85642,
-  "ok": 82564,
-  "robots": 1
+  "pedidos": 85766,
+  "ok": 82065,
+  "robots": 6
  },
  "tono": {
-  "0": 41862,
-  "n": 31205,
-  "p": 10973
+  "0": 41345,
+  "n": 30984,
+  "p": 11332
  },
  "cebo": [
   [
    "A24",
-   24.2,
-   1013
+   29.9,
+   885
   ],
   [
    "El Trece",
-   22.0,
-   1113
-  ],
-  [
-   "Radio Mitre",
-   19.6,
-   1927
-  ],
-  [
-   "Olé",
-   18.2,
-   1395
+   25.8,
+   1039
   ],
   [
    "El Destape",
-   18.0,
-   1242
+   22.5,
+   1344
   ],
   [
    "C5N",
-   17.8,
-   1105
+   21.2,
+   1084
   ],
   [
-   "El Cronista",
-   16.2,
-   1289
-  ],
-  [
-   "TN",
-   16.2,
-   3661
-  ],
-  [
-   "Canal 26",
-   16.0,
-   1014
+   "Radio Mitre",
+   19.7,
+   2238
   ],
   [
    "La Gaceta",
-   16.0,
-   1403
+   18.0,
+   1193
   ],
   [
-   "La Nación",
-   14.3,
-   3541
+   "El Cronista",
+   17.4,
+   1233
   ],
   [
    "Río Negro",
-   13.9,
-   1971
+   16.3,
+   2361
+  ],
+  [
+   "TN",
+   15.9,
+   3675
+  ],
+  [
+   "Olé",
+   15.7,
+   1315
+  ],
+  [
+   "La Nación",
+   15.6,
+   3438
+  ],
+  [
+   "Canal 26",
+   13.8,
+   1014
   ],
   [
    "Los Andes",
-   12.9,
-   1207
-  ],
-  [
-   "Infocielo",
-   12.3,
-   1126
-  ],
-  [
-   "Perfil",
-   11.3,
-   2906
+   13.2,
+   1092
   ],
   [
    "La Voz",
-   10.8,
-   1069
-  ],
-  [
-   "Diario de Cuyo",
-   10.3,
-   960
-  ],
-  [
-   "Aire de Santa Fe",
-   10.2,
-   968
-  ],
-  [
-   "Eldoce",
-   10.2,
-   849
-  ],
-  [
-   "Clarín",
-   9.8,
-   4113
-  ],
-  [
-   "Ámbito",
-   9.6,
-   738
-  ],
-  [
-   "Infobae",
-   8.6,
-   26868
+   12.6,
+   1085
   ],
   [
    "Rosario3",
-   8.6,
-   928
+   12.6,
+   836
   ],
   [
-   "Conclusión",
-   8.4,
-   628
+   "Perfil",
+   11.5,
+   3391
+  ],
+  [
+   "Ámbito",
+   11.4,
+   634
+  ],
+  [
+   "Eldoce",
+   11.0,
+   729
+  ],
+  [
+   "Infocielo",
+   10.7,
+   967
+  ],
+  [
+   "Aire de Santa Fe",
+   10.6,
+   814
+  ],
+  [
+   "Clarín",
+   10.6,
+   3221
+  ],
+  [
+   "Diario de Cuyo",
+   10.1,
+   918
   ],
   [
    "Cadena 3",
-   7.8,
-   2586
+   9.1,
+   2714
+  ],
+  [
+   "Infobae",
+   8.9,
+   28932
+  ],
+  [
+   "Conclusión",
+   7.5,
+   644
   ],
   [
    "La Capital",
-   7.6,
-   1079
+   7.4,
+   1012
   ],
   [
    "La Nueva (Bahía Blanca)",
-   7.4,
-   808
-  ],
-  [
-   "El Ciudadano",
-   6.8,
-   689
-  ],
-  [
-   "El Día (La Plata)",
-   6.6,
-   1792
+   7.1,
+   687
   ],
   [
    "Noticias Argentinas",
-   6.5,
-   1624
+   7.1,
+   1592
+  ],
+  [
+   "El Día (La Plata)",
+   6.3,
+   1781
+  ],
+  [
+   "El Litoral",
+   6.3,
+   927
   ],
   [
    "Uno Santa Fe",
    6.0,
-   1045
+   865
+  ],
+  [
+   "El Ciudadano",
+   5.5,
+   635
   ],
   [
    "El Tribuno",
-   5.7,
-   933
-  ],
-  [
-   "El Diario de la República",
-   5.6,
-   305
-  ],
-  [
-   "El Litoral",
    5.5,
-   1073
-  ],
-  [
-   "Misiones Online",
-   5.4,
-   1699
-  ],
-  [
-   "Página/12",
-   4.8,
-   1348
-  ],
-  [
-   "La Capital (Mar del Plata)",
-   4.0,
-   968
+   852
   ],
   [
    "Diario Chaco",
-   3.4,
-   904
+   5.1,
+   739
+  ],
+  [
+   "Misiones Online",
+   4.5,
+   1618
+  ],
+  [
+   "Página/12",
+   4.5,
+   1267
   ],
   [
    "Elonce",
-   3.2,
-   1828
+   3.5,
+   1610
+  ],
+  [
+   "La Capital (Mar del Plata)",
+   2.8,
+   784
   ],
   [
    "El Chubut",
-   1.1,
-   991
+   1.7,
+   1018
   ]
  ],
  "neg": [
   [
-   "Diario Chaco",
-   50.6,
-   904
-  ],
-  [
    "Conclusión",
-   49.0,
-   628
+   48.9,
+   644
   ],
   [
-   "El Diario de la República",
-   45.6,
-   305
+   "Diario Chaco",
+   48.7,
+   739
   ],
   [
    "Aire de Santa Fe",
-   43.7,
-   968
-  ],
-  [
-   "La Voz",
-   42.9,
-   1069
-  ],
-  [
-   "El Día (La Plata)",
-   42.8,
-   1792
-  ],
-  [
-   "Misiones Online",
-   42.6,
-   1699
-  ],
-  [
-   "C5N",
-   42.0,
-   1105
-  ],
-  [
-   "Rosario3",
-   41.5,
-   928
+   47.3,
+   814
   ],
   [
    "A24",
-   41.4,
-   1013
+   46.6,
+   885
   ],
   [
-   "Eldoce",
-   41.2,
-   849
-  ],
-  [
-   "El Destape",
-   40.5,
-   1242
+   "C5N",
+   46.6,
+   1084
   ],
   [
    "El Ciudadano",
-   40.3,
-   689
+   46.1,
+   635
   ],
   [
-   "Infobae",
-   40.3,
-   26868
+   "Rosario3",
+   43.5,
+   836
   ],
   [
-   "El Tribuno",
-   39.9,
-   933
+   "Eldoce",
+   43.2,
+   729
+  ],
+  [
+   "La Voz",
+   43.2,
+   1085
   ],
   [
    "Noticias Argentinas",
-   39.7,
-   1624
-  ],
-  [
-   "Página/12",
-   39.5,
-   1348
+   42.7,
+   1592
   ],
   [
    "El Trece",
-   38.1,
-   1113
+   42.4,
+   1039
+  ],
+  [
+   "El Día (La Plata)",
+   41.4,
+   1781
+  ],
+  [
+   "Infobae",
+   40.0,
+   28932
   ],
   [
    "El Litoral",
-   37.2,
-   1073
+   38.2,
+   927
   ],
   [
-   "Infocielo",
-   37.1,
-   1126
+   "Misiones Online",
+   38.2,
+   1618
   ],
   [
-   "La Gaceta",
-   37.1,
-   1403
+   "Página/12",
+   38.1,
+   1267
   ],
   [
-   "La Nueva (Bahía Blanca)",
-   36.5,
-   808
-  ],
-  [
-   "Cadena 3",
-   36.4,
-   2586
-  ],
-  [
-   "Perfil",
-   36.4,
-   2906
-  ],
-  [
-   "TN",
-   35.6,
-   3661
-  ],
-  [
-   "Ámbito",
-   35.5,
-   738
+   "El Tribuno",
+   37.4,
+   852
   ],
   [
    "Elonce",
-   35.0,
-   1828
+   37.2,
+   1610
+  ],
+  [
+   "El Destape",
+   37.0,
+   1344
+  ],
+  [
+   "Cadena 3",
+   36.9,
+   2714
+  ],
+  [
+   "Ámbito",
+   36.4,
+   634
+  ],
+  [
+   "Perfil",
+   36.2,
+   3391
+  ],
+  [
+   "TN",
+   36.2,
+   3675
+  ],
+  [
+   "La Gaceta",
+   34.6,
+   1193
   ],
   [
    "La Capital",
-   33.8,
-   1079
-  ],
-  [
-   "Clarín",
-   33.7,
-   4113
-  ],
-  [
-   "Los Andes",
-   33.5,
-   1207
-  ],
-  [
-   "Radio Mitre",
-   33.5,
-   1927
+   33.6,
+   1012
   ],
   [
    "La Nación",
-   33.3,
-   3541
+   33.6,
+   3438
   ],
   [
-   "La Capital (Mar del Plata)",
-   32.1,
-   968
+   "La Nueva (Bahía Blanca)",
+   33.3,
+   687
+  ],
+  [
+   "Clarín",
+   33.1,
+   3221
+  ],
+  [
+   "Infocielo",
+   32.9,
+   967
   ],
   [
    "El Cronista",
-   28.7,
-   1289
+   31.1,
+   1233
   ],
   [
-   "Uno Santa Fe",
-   28.0,
-   1045
+   "Radio Mitre",
+   31.1,
+   2238
+  ],
+  [
+   "La Capital (Mar del Plata)",
+   28.8,
+   784
+  ],
+  [
+   "Los Andes",
+   28.5,
+   1092
   ],
   [
    "Canal 26",
-   27.6,
+   27.4,
    1014
   ],
   [
-   "Diario de Cuyo",
-   27.5,
-   960
+   "Río Negro",
+   26.1,
+   2361
   ],
   [
-   "Río Negro",
-   25.9,
-   1971
+   "Uno Santa Fe",
+   26.1,
+   865
+  ],
+  [
+   "Diario de Cuyo",
+   24.3,
+   918
   ],
   [
    "Olé",
-   21.9,
-   1395
+   20.5,
+   1315
   ],
   [
    "El Chubut",
-   17.9,
-   991
+   20.3,
+   1018
   ]
  ],
  "firm": [
   [
    "TN",
-   80.2,
-   3661
+   83.6,
+   3675
   ],
   [
    "Misiones Online",
-   75.2,
-   1687
+   68.6,
+   1606
   ],
   [
    "Eldoce",
-   60.4,
-   833
+   58.4,
+   702
   ],
   [
    "El Cronista",
-   55.2,
-   1285
-  ],
-  [
-   "Canal 26",
-   46.0,
-   998
+   56.3,
+   1221
   ],
   [
    "Los Andes",
-   45.1,
-   1172
+   48.9,
+   1055
   ],
   [
    "Noticias Argentinas",
-   43.3,
-   1624
+   45.4,
+   1592
+  ],
+  [
+   "Canal 26",
+   44.1,
+   1003
   ],
   [
    "Infobae",
-   42.4,
-   26868
+   43.3,
+   28932
   ],
   [
    "Página/12",
-   41.2,
-   1310
+   39.7,
+   1235
   ],
   [
    "Ámbito",
-   37.4,
-   737
+   38.5,
+   633
   ],
   [
    "El Trece",
-   37.3,
-   925
+   36.7,
+   867
   ],
   [
    "La Nación",
-   36.5,
-   3540
-  ],
-  [
-   "La Gaceta",
-   28.0,
-   1400
+   36.4,
+   3435
   ],
   [
    "Río Negro",
-   27.6,
-   1915
+   30.8,
+   2312
   ],
   [
    "Olé",
-   27.4,
-   1395
+   28.5,
+   1314
   ],
   [
    "Diario de Cuyo",
-   25.9,
-   884
+   27.1,
+   764
   ],
   [
-   "La Capital",
-   24.1,
-   1079
-  ],
-  [
-   "Perfil",
-   21.7,
-   2868
+   "La Gaceta",
+   27.1,
+   1186
   ],
   [
    "Clarín",
-   21.3,
-   4100
+   24.0,
+   3218
   ],
   [
-   "El Destape",
-   17.5,
-   1220
-  ],
-  [
-   "Aire de Santa Fe",
-   15.6,
-   968
+   "La Capital",
+   19.8,
+   1012
   ],
   [
    "El Tribuno",
-   13.8,
-   688
+   16.6,
+   783
   ],
   [
-   "El Ciudadano",
-   9.5,
-   687
+   "Aire de Santa Fe",
+   14.6,
+   814
   ],
   [
-   "La Nueva (Bahía Blanca)",
-   8.3,
-   806
+   "El Destape",
+   10.6,
+   1149
   ],
   [
-   "C5N",
-   7.7,
-   1066
+   "Perfil",
+   9.4,
+   3012
   ],
   [
    "El Litoral",
-   7.5,
-   955
+   7.9,
+   838
   ],
   [
-   "Infocielo",
-   5.0,
-   1079
+   "El Ciudadano",
+   7.6,
+   633
   ],
   [
-   "A24",
-   4.8,
-   1005
+   "La Nueva (Bahía Blanca)",
+   7.3,
+   685
+  ],
+  [
+   "C5N",
+   4.6,
+   1031
+  ],
+  [
+   "Uno Santa Fe",
+   4.3,
+   843
   ],
   [
    "El Día (La Plata)",
    4.2,
-   1791
+   1779
   ],
   [
-   "Uno Santa Fe",
+   "Infocielo",
    3.9,
-   1016
+   941
   ],
   [
-   "Cadena 3",
-   3.7,
-   2543
-  ],
-  [
-   "La Voz",
-   2.5,
-   989
+   "A24",
+   3.4,
+   865
   ],
   [
    "El Chubut",
-   2.0,
-   962
+   3.4,
+   980
+  ],
+  [
+   "Cadena 3",
+   2.6,
+   2670
+  ],
+  [
+   "La Voz",
+   1.3,
+   995
   ],
   [
    "Rosario3",
-   1.1,
-   921
-  ],
-  [
-   "El Diario de la República",
-   0.8,
-   242
+   0.9,
+   812
   ],
   [
    "Radio Mitre",
-   0.6,
-   1904
+   0.5,
+   2204
   ],
   [
-   "Rosarioplus",
-   0.5,
-   221
+   "El Diario de la República",
+   0.4,
+   226
   ],
   [
    "Conclusión",
    0.0,
-   628
+   644
   ],
   [
    "Elonce",
    0.0,
-   1458
+   1333
   ],
   [
    "La Capital (Mar del Plata)",
    0.0,
-   897
-  ],
-  [
-   "Radio Continental",
-   0.0,
-   222
+   741
   ],
   [
    "Rosario Nuestro",
    0.0,
-   254
+   225
   ]
  ],
  "exag": [
   [
+   "Olé",
+   53.2,
+   269
+  ],
+  [
    "El Cronista",
-   47.8,
-   370
-  ],
-  [
-   "La Nación",
-   46.0,
-   1150
-  ],
-  [
-   "Noticias Argentinas",
-   46.0,
-   644
-  ],
-  [
-   "La Nueva (Bahía Blanca)",
-   45.1,
-   293
+   51.3,
+   380
   ],
   [
    "El Trece",
-   45.0,
-   422
+   47.7,
+   438
   ],
   [
-   "Uno Santa Fe",
-   42.8,
-   290
+   "La Gaceta",
+   46.0,
+   411
+  ],
+  [
+   "Noticias Argentinas",
+   45.8,
+   679
   ],
   [
    "Perfil",
-   42.6,
-   1037
+   44.7,
+   1192
   ],
   [
-   "Infobae",
-   42.1,
-   5629
-  ],
-  [
-   "Ámbito",
-   41.8,
-   261
-  ],
-  [
-   "Olé",
-   41.6,
-   305
+   "La Nación",
+   43.7,
+   1119
   ],
   [
    "Canal 26",
-   41.1,
-   280
+   43.3,
+   275
+  ],
+  [
+   "La Nueva (Bahía Blanca)",
+   43.0,
+   228
   ],
   [
    "Radio Mitre",
-   40.7,
-   641
+   42.1,
+   692
+  ],
+  [
+   "Infobae",
+   41.8,
+   6193
+  ],
+  [
+   "Uno Santa Fe",
+   41.1,
+   224
+  ],
+  [
+   "Rosario Nuestro",
+   40.3,
+   119
+  ],
+  [
+   "Río Negro",
+   40.3,
+   615
+  ],
+  [
+   "Ámbito",
+   40.3,
+   231
+  ],
+  [
+   "Los Andes",
+   39.9,
+   311
   ],
   [
    "Página/12",
-   40.0,
-   522
+   38.8,
+   454
   ],
   [
    "Diario de Cuyo",
-   38.9,
-   252
-  ],
-  [
-   "El Diario de la República",
-   38.6,
-   132
-  ],
-  [
-   "TN",
-   38.3,
-   1216
-  ],
-  [
-   "El Tribuno",
-   38.0,
-   279
+   38.4,
+   219
   ],
   [
    "La Capital",
    37.9,
-   364
-  ],
-  [
-   "C5N",
-   37.5,
-   464
-  ],
-  [
-   "El Chubut",
-   37.4,
-   174
-  ],
-  [
-   "Río Negro",
-   37.2,
-   511
-  ],
-  [
-   "A24",
-   36.9,
-   412
-  ],
-  [
-   "La Gaceta",
-   35.5,
-   519
-  ],
-  [
-   "Los Andes",
-   35.4,
-   404
-  ],
-  [
-   "Infocielo",
-   34.1,
-   408
-  ],
-  [
-   "Conclusión",
-   33.1,
-   308
-  ],
-  [
-   "Cadena 3",
-   32.6,
-   930
+   340
   ],
   [
    "El Ciudadano",
-   32.4,
-   278
+   37.7,
+   292
   ],
   [
-   "Rosario3",
-   31.7,
-   385
+   "A24",
+   37.3,
+   410
   ],
   [
-   "La Capital (Mar del Plata)",
-   31.5,
-   308
+   "El Chubut",
+   35.5,
+   197
   ],
   [
-   "Clarín",
-   31.0,
-   1379
-  ],
-  [
-   "La Voz",
-   31.0,
-   458
+   "El Tribuno",
+   34.7,
+   314
   ],
   [
    "Misiones Online",
-   30.9,
-   719
+   34.7,
+   616
   ],
   [
-   "El Destape",
-   30.1,
-   458
+   "C5N",
+   34.5,
+   504
   ],
   [
-   "El Día (La Plata)",
-   29.6,
-   767
+   "Infocielo",
+   34.4,
+   314
   ],
   [
-   "Eldoce",
-   28.4,
-   349
+   "TN",
+   34.4,
+   1217
+  ],
+  [
+   "Rosario3",
+   34.3,
+   362
+  ],
+  [
+   "Cadena 3",
+   33.9,
+   986
   ],
   [
    "El Litoral",
-   27.6,
-   398
+   33.8,
+   349
   ],
   [
-   "Rosario Nuestro",
-   25.6,
-   129
+   "La Voz",
+   32.3,
+   467
   ],
   [
-   "Aire de Santa Fe",
-   24.4,
-   422
-  ],
-  [
-   "Elonce",
-   22.1,
-   533
+   "El Día (La Plata)",
+   32.1,
+   738
   ],
   [
    "Rosarioplus",
-   19.8,
-   126
+   31.7,
+   104
+  ],
+  [
+   "Clarín",
+   31.5,
+   1062
+  ],
+  [
+   "Conclusión",
+   31.5,
+   314
+  ],
+  [
+   "El Diario de la República",
+   29.8,
+   124
+  ],
+  [
+   "Aire de Santa Fe",
+   29.4,
+   385
+  ],
+  [
+   "El Destape",
+   28.4,
+   387
+  ],
+  [
+   "Eldoce",
+   28.0,
+   314
+  ],
+  [
+   "La Capital (Mar del Plata)",
+   24.9,
+   221
+  ],
+  [
+   "Elonce",
+   21.0,
+   485
   ]
  ],
  "largo": [
   [
    "Ámbito",
-   859
+   860
   ],
   [
    "La Nación",
-   776
+   761
   ],
   [
    "El Cronista",
-   629
+   603
   ],
   [
-   "El Destape",
-   616
+   "Infobae",
+   598
   ],
   [
-   "La Capital",
-   604
+   "Clarín",
+   595
   ]
  ],
  "ents": [
   [
+   "Boca",
+   1686
+  ],
+  [
    "Javier Milei",
-   2233
+   1499
   ],
   [
    "Papa León XIV",
-   2066
+   1079
   ],
   [
    "Donald Trump",
-   1430
+   976
   ],
   [
-   "Boca",
-   1241
-  ],
-  [
-   "River",
-   1163
+   "Selección Argentina",
+   836
   ],
   [
    "Policía",
-   712
+   646
   ]
  ],
  "modelos_tono": [
@@ -931,358 +911,289 @@
  ],
  "dolar_blue": [
   [
-   "2026-10-07",
-   1550.0
-  ],
-  [
-   "2026-10-08",
-   1555.0
-  ],
-  [
-   "2026-10-09",
-   1540.0
-  ],
-  [
-   "2026-10-10",
-   1540.0
-  ],
-  [
-   "2026-10-11",
-   1540.0
-  ],
-  [
-   "2026-10-12",
-   1540.0
-  ],
-  [
-   "2026-10-13",
-   1540.0
-  ],
-  [
-   "2026-10-14",
-   1550.0
-  ],
-  [
-   "2026-10-15",
-   1550.0
-  ],
-  [
-   "2026-10-16",
-   1545.0
-  ],
-  [
-   "2026-10-17",
-   1555.0
-  ],
-  [
-   "2026-10-18",
-   1555.0
-  ],
-  [
-   "2026-10-19",
-   1555.0
-  ],
-  [
-   "2026-10-20",
-   1560.0
-  ],
-  [
-   "2026-10-21",
-   1570.0
-  ],
-  [
-   "2026-10-22",
+   "2026-11-13",
    1565.0
   ],
   [
-   "2026-10-23",
-   1565.0
-  ],
-  [
-   "2026-10-24",
-   1565.0
-  ],
-  [
-   "2026-10-25",
-   1565.0
-  ],
-  [
-   "2026-10-26",
-   1565.0
-  ],
-  [
-   "2026-10-27",
+   "2026-11-14",
    1575.0
   ],
   [
-   "2026-10-28",
+   "2026-11-15",
    1575.0
   ],
   [
-   "2026-10-29",
-   1565.0
+   "2026-11-16",
+   1575.0
   ],
   [
-   "2026-10-30",
-   1565.0
+   "2026-11-17",
+   1600.0
   ],
   [
-   "2026-10-31",
-   1565.0
+   "2026-11-18",
+   1605.0
   ],
   [
-   "2026-11-01",
-   1565.0
+   "2026-11-19",
+   1630.0
   ],
   [
-   "2026-11-02",
-   1565.0
+   "2026-11-20",
+   1640.0
   ],
   [
-   "2026-11-03",
-   1565.0
+   "2026-11-21",
+   1675.0
   ],
   [
-   "2026-11-04",
-   1570.0
+   "2026-11-22",
+   1675.0
   ],
   [
-   "2026-11-05",
-   1560.0
+   "2026-11-23",
+   1675.0
   ],
   [
-   "2026-11-06",
-   1555.0
+   "2026-11-24",
+   1675.0
+  ],
+  [
+   "2026-11-25",
+   1700.0
+  ],
+  [
+   "2026-11-26",
+   1710.0
+  ],
+  [
+   "2026-11-27",
+   1710.0
   ]
  ],
+ "ret": 14,
  "clima": [
   {
-   "dia": "2026-10-22",
-   "n": 1353,
-   "neg": 43.0,
+   "dia": "2026-11-13",
+   "n": 2744,
+   "neg": 38.1,
    "blue": 1565.0
   },
   {
-   "dia": "2026-10-23",
-   "n": 2309,
-   "neg": 35.9,
-   "blue": 1565.0
-  },
-  {
-   "dia": "2026-10-24",
-   "n": 3791,
-   "neg": 37.7,
-   "blue": 1565.0
-  },
-  {
-   "dia": "2026-10-25",
-   "n": 4475,
-   "neg": 33.2,
-   "blue": 1565.0
-  },
-  {
-   "dia": "2026-10-26",
-   "n": 6538,
-   "neg": 34.5,
-   "blue": 1565.0
-  },
-  {
-   "dia": "2026-10-27",
-   "n": 6732,
-   "neg": 38.9,
-   "blue": 1575.0
-  },
-  {
-   "dia": "2026-10-28",
-   "n": 6866,
-   "neg": 40.4,
-   "blue": 1575.0
-  },
-  {
-   "dia": "2026-10-29",
-   "n": 7046,
-   "neg": 39.9,
-   "blue": 1565.0
-  },
-  {
-   "dia": "2026-10-30",
-   "n": 6174,
-   "neg": 36.8,
-   "blue": 1565.0
-  },
-  {
-   "dia": "2026-10-31",
-   "n": 4517,
-   "neg": 34.9,
-   "blue": 1565.0
-  },
-  {
-   "dia": "2026-11-01",
-   "n": 4411,
-   "neg": 34.1,
-   "blue": 1565.0
-  },
-  {
-   "dia": "2026-11-02",
-   "n": 6000,
+   "dia": "2026-11-14",
+   "n": 4390,
    "neg": 35.3,
-   "blue": 1565.0
+   "blue": 1575.0
   },
   {
-   "dia": "2026-11-03",
-   "n": 6828,
-   "neg": 40.1,
-   "blue": 1565.0
+   "dia": "2026-11-15",
+   "n": 4276,
+   "neg": 35.1,
+   "blue": 1575.0
   },
   {
-   "dia": "2026-11-04",
-   "n": 6008,
-   "neg": 38.6,
-   "blue": 1570.0
+   "dia": "2026-11-16",
+   "n": 6175,
+   "neg": 37.9,
+   "blue": 1575.0
   },
   {
-   "dia": "2026-11-05",
-   "n": 6643,
+   "dia": "2026-11-17",
+   "n": 6919,
+   "neg": 38.7,
+   "blue": 1600.0
+  },
+  {
+   "dia": "2026-11-18",
+   "n": 6895,
+   "neg": 36.4,
+   "blue": 1605.0
+  },
+  {
+   "dia": "2026-11-19",
+   "n": 6927,
+   "neg": 37.0,
+   "blue": 1630.0
+  },
+  {
+   "dia": "2026-11-20",
+   "n": 6447,
+   "neg": 37.4,
+   "blue": 1640.0
+  },
+  {
+   "dia": "2026-11-21",
+   "n": 4645,
+   "neg": 34.3,
+   "blue": 1675.0
+  },
+  {
+   "dia": "2026-11-22",
+   "n": 4334,
+   "neg": 34.3,
+   "blue": 1675.0
+  },
+  {
+   "dia": "2026-11-23",
+   "n": 5353,
+   "neg": 38.3,
+   "blue": 1675.0
+  },
+  {
+   "dia": "2026-11-24",
+   "n": 7163,
    "neg": 37.8,
-   "blue": 1560.0
+   "blue": 1675.0
+  },
+  {
+   "dia": "2026-11-25",
+   "n": 6917,
+   "neg": 38.2,
+   "blue": 1700.0
+  },
+  {
+   "dia": "2026-11-26",
+   "n": 6668,
+   "neg": 39.2,
+   "blue": 1710.0
   }
  ],
- "clima_r": 0.31,
- "clima_dias": 15,
+ "clima_r": 0.14,
+ "clima_dias": 14,
  "termo": {
-  "val": 36,
+  "val": 37,
   "banda": "Moderado",
-  "n": 6153,
-  "prom": 36.8,
+  "n": 5996,
+  "prom": 37.1,
   "dias": [
    [
-    "2026-10-30",
-    36.8
+    "2026-11-20",
+    37.4
    ],
    [
-    "2026-10-31",
-    34.9
+    "2026-11-21",
+    34.3
    ],
    [
-    "2026-11-01",
-    34.1
+    "2026-11-22",
+    34.3
    ],
    [
-    "2026-11-02",
-    35.3
+    "2026-11-23",
+    38.3
    ],
    [
-    "2026-11-03",
-    40.1
-   ],
-   [
-    "2026-11-04",
-    38.6
-   ],
-   [
-    "2026-11-05",
+    "2026-11-24",
     37.8
+   ],
+   [
+    "2026-11-25",
+    38.2
+   ],
+   [
+    "2026-11-26",
+    39.2
    ]
   ],
-  "hasta": "2026-11-06 16:00:00"
+  "hasta": "2026-11-27 14:59:27"
  },
  "historia": {
-  "medios": 22,
-  "notas": 24,
+  "medios": 18,
+  "notas": 22,
   "recortes": [
    {
-    "medio": "Canal 26",
-    "titulo": "Cristiano Ronaldo anunció su retiro de la Selección de Portugal",
-    "hora": "07:50",
-    "fecha": "2026-11-05",
-    "tono": "0",
+    "medio": "TN",
+    "titulo": "Murió Andy Taylor, el guitarrista de Duran Duran: así lo despidió la banda",
+    "hora": "18:52",
+    "fecha": "2026-11-25",
+    "tono": "n",
     "cebo": 0,
     "demora_min": 0
    },
    {
-    "medio": "La Gaceta",
-    "titulo": "Cristiano Ronaldo anunció su retiro de la Selección de Portugal después de 23 años",
-    "hora": "07:58",
-    "fecha": "2026-11-05",
-    "tono": "0",
-    "cebo": 0,
-    "demora_min": 8
-   },
-   {
-    "medio": "Diario Chaco",
-    "titulo": "Fin de una era: Cristiano Ronaldo anunció su retiro de la selección de Portugal después de 23 años",
-    "hora": "08:05",
-    "fecha": "2026-11-05",
-    "tono": "0",
-    "cebo": 0,
-    "demora_min": 15
-   },
-   {
-    "medio": "Olé",
-    "titulo": "Cristiano Ronaldo anuncia su retiro de la selección de Portugal",
-    "hora": "08:06",
-    "fecha": "2026-11-05",
-    "tono": "0",
-    "cebo": 0,
-    "demora_min": 16
-   },
-   {
     "medio": "Noticias Argentinas",
-    "titulo": "Fin de una era: Cristiano Ronaldo anunció su retiro de la selección de Portugal tras 23 años",
-    "hora": "08:30",
-    "fecha": "2026-11-05",
-    "tono": "0",
+    "titulo": "Murió Andy Taylor, guitarrista de Duran Duran a los 65 años",
+    "hora": "19:10",
+    "fecha": "2026-11-25",
+    "tono": "n",
     "cebo": 0,
-    "demora_min": 40
+    "demora_min": 18
    },
    {
-    "medio": "Eldoce",
-    "titulo": "Cristiano Ronaldo anunció su retiro de la selección de Portugal tras 23 años",
-    "hora": "08:35",
-    "fecha": "2026-11-05",
-    "tono": "0",
+    "medio": "Canal 26",
+    "titulo": "Murió Andy Taylor, histórico guitarrista de Duran Duran, a los 65 años tras luchar contra el cáncer",
+    "hora": "19:15",
+    "fecha": "2026-11-25",
+    "tono": "n",
     "cebo": 0,
-    "demora_min": 45
+    "demora_min": 23
+   },
+   {
+    "medio": "C5N",
+    "titulo": "Murió Andy Taylor, el legendario guitarrista de Duran Duran",
+    "hora": "19:20",
+    "fecha": "2026-11-25",
+    "tono": "n",
+    "cebo": 0,
+    "demora_min": 28
+   },
+   {
+    "medio": "Perfil",
+    "titulo": "Murió Andy Taylor, el histórico guitarrista de Duran Duran, a los 65 años",
+    "hora": "19:24",
+    "fecha": "2026-11-25",
+    "tono": "n",
+    "cebo": 0,
+    "demora_min": 32
+   },
+   {
+    "medio": "La Capital (Mar del Plata)",
+    "titulo": "Murió el guitarrista de Duran Duran, Andy Taylor",
+    "hora": "19:30",
+    "fecha": "2026-11-25",
+    "tono": "n",
+    "cebo": 0,
+    "demora_min": 38
    }
   ]
  },
  "tapa": [
   {
-   "medio": "Infobae",
-   "titulo": "Milei llega a Madrid para asistir a la Cumbre Iberoamericana",
-   "hora": "12:32",
-   "fecha": "2026-11-04",
+   "medio": "La Voz",
+   "titulo": "Uruguay: una turista argentina murió ahogada en una playa nudista cerca de Punta del Este",
+   "hora": "22:57",
+   "fecha": "2026-11-25",
+   "tono": "n",
+   "cebo": 0,
+   "demora_min": 0,
+   "medios_historia": 16
+  },
+  {
+   "medio": "Radio 10",
+   "titulo": "Boca recibe a Independiente Rivadavia: hora, TV y probables formaciones",
+   "hora": "17:13",
+   "fecha": "2026-11-24",
    "tono": "0",
    "cebo": 0,
    "demora_min": 0,
-   "medios_historia": 19
+   "medios_historia": 15
+  },
+  {
+   "medio": "Rosario3",
+   "titulo": "Santiago Maratea anunció el cierre de su cuenta de Instagram: “No quiero ser más influencer”",
+   "hora": "10:16",
+   "fecha": "2026-11-25",
+   "tono": "n",
+   "cebo": 0,
+   "demora_min": 677,
+   "medios_historia": 14
   },
   {
    "medio": "C5N",
-   "titulo": "El papa León XIV recibió a Bob Dylan en el Vaticano mientras prepara su gira en Sudamérica",
-   "hora": "16:16",
-   "fecha": "2026-11-04",
-   "tono": "0",
-   "cebo": 0,
-   "demora_min": 120,
-   "medios_historia": 15
-  },
-  {
-   "medio": "Infocielo",
-   "titulo": "Murió en La Plata Elsa Pavón, cofundadora de \"Abuelas\" y la primera en recuperar a su nieta",
-   "hora": "09:47",
-   "fecha": "2026-11-05",
-   "tono": "n",
-   "cebo": 0,
-   "demora_min": 0,
-   "medios_historia": 15
-  },
-  {
-   "medio": "El Destape",
-   "titulo": "Santiago Peña quedó a un paso de la destitución por juicio político en Paraguay",
-   "hora": "10:29",
-   "fecha": "2026-11-05",
-   "tono": "n",
+   "titulo": "Diputados aprobó la reforma de la Carta Orgánica del Banco Central",
+   "hora": "14:01",
+   "fecha": "2026-11-26",
+   "tono": "p",
    "cebo": 0,
    "demora_min": 0,
    "medios_historia": 13
@@ -1290,25 +1201,49 @@
  ],
  "primicia": [
   [
-   "Infobae",
-   64
+   "Noticias Argentinas",
+   75
   ],
   [
-   "Noticias Argentinas",
-   64
+   "Infobae",
+   75
   ],
   [
    "TN",
-   60
+   57
   ]
  ],
- "historias_compartidas": 489,
+ "historias_compartidas": 531,
  "cebo_ej": [
   {
-   "medio": "Perfil",
-   "titulo": "¿Por qué los manifestantes indios tienen en el punto de mira a la Comisión Electoral?",
-   "hora": "19:14",
-   "fecha": "2026-11-05",
+   "medio": "Olé",
+   "titulo": "La desopilante explicación de Colapinto: ¿por qué abordó un avión con el casco puesto?",
+   "hora": "14:46",
+   "fecha": "2026-11-26",
+   "cebo": 3,
+   "rasgos": [
+    "pregunta",
+    "adjetivo exagerado",
+    "intriga"
+   ],
+   "marcas": [
+    [
+     3,
+     14,
+     "exagera"
+    ],
+    [
+     42,
+     49,
+     "intriga"
+    ]
+   ]
+  },
+  {
+   "medio": "La Nación",
+   "titulo": "¿Cómo saber si tu perro necesita ir al veterinario? Las señales de alerta que no debés ignorar",
+   "hora": "18:42",
+   "fecha": "2026-11-25",
    "cebo": 3,
    "rasgos": [
     "pregunta",
@@ -1318,131 +1253,143 @@
    "marcas": [
     [
      1,
-     8,
+     11,
      "intriga"
     ],
     [
-     56,
+     15,
+     17,
+     "segunda_persona"
+    ]
+   ]
+  },
+  {
+   "medio": "TN",
+   "titulo": "Calor extremo: ¿cuáles son los 4 síntomas que alertan que tu cuerpo está en riesgo?",
+   "hora": "06:00",
+   "fecha": "2026-11-24",
+   "cebo": 3,
+   "rasgos": [
+    "pregunta",
+    "intriga",
+    "segunda persona"
+   ],
+   "marcas": [
+    [
+     16,
+     26,
+     "intriga"
+    ],
+    [
+     58,
      60,
      "segunda_persona"
     ],
     [
-     84,
-     85,
+     82,
+     83,
+     "pregunta"
+    ]
+   ]
+  },
+  {
+   "medio": "Río Negro",
+   "titulo": "¿Hay que desenchufar el cargador del celular? Lo que tenés que saber para evitar problemas",
+   "hora": "14:06",
+   "fecha": "2026-11-23",
+   "cebo": 3,
+   "rasgos": [
+    "pregunta",
+    "intriga",
+    "segunda persona"
+   ],
+   "marcas": [
+    [
+     0,
+     45,
+     "pregunta"
+    ],
+    [
+     46,
+     52,
+     "intriga"
+    ],
+    [
+     53,
+     58,
+     "segunda_persona"
+    ]
+   ]
+  },
+  {
+   "medio": "Noticias Argentinas",
+   "titulo": "¿Milei podría haber hecho todo lo que hizo en el Banco Central con la nueva ley?",
+   "hora": "13:46",
+   "fecha": "2026-11-27",
+   "cebo": 2,
+   "rasgos": [
+    "pregunta",
+    "intriga"
+   ],
+   "marcas": [
+    [
+     31,
+     37,
+     "intriga"
+    ],
+    [
+     79,
+     80,
      "pregunta"
     ]
    ]
   },
   {
    "medio": "Infobae",
-   "titulo": "Lo que debes saber sobre las amenazas de bomba contra vuelos en Europa",
-   "hora": "13:45",
-   "fecha": "2026-11-05",
-   "cebo": 3,
-   "rasgos": [
-    "adjetivo exagerado",
-    "intriga",
-    "segunda persona"
-   ],
-   "marcas": [
-    [
-     0,
-     6,
-     "intriga"
-    ],
-    [
-     7,
-     12,
-     "segunda_persona"
-    ],
-    [
-     41,
-     46,
-     "exagera"
-    ]
-   ]
-  },
-  {
-   "medio": "TN",
-   "titulo": "¿Por qué el exceso de proteínas puede dañar los riñones de tu hijo adolescente?",
-   "hora": "10:39",
-   "fecha": "2026-11-04",
-   "cebo": 3,
-   "rasgos": [
-    "pregunta",
-    "intriga",
-    "segunda persona"
-   ],
-   "marcas": [
-    [
-     1,
-     8,
-     "intriga"
-    ],
-    [
-     59,
-     61,
-     "segunda_persona"
-    ],
-    [
-     78,
-     79,
-     "pregunta"
-    ]
-   ]
-  },
-  {
-   "medio": "La Voz",
-   "titulo": "¿Lo sabías? Qué es el Mystery travel: la tendencia de viajar que cada vez se hace más popular",
-   "hora": "00:10",
-   "fecha": "2026-11-03",
-   "cebo": 3,
-   "rasgos": [
-    "pregunta",
-    "intriga",
-    "segunda persona"
-   ],
-   "marcas": [
-    [
-     4,
-     10,
-     "segunda_persona"
-    ],
-    [
-     12,
-     18,
-     "intriga"
-    ]
-   ]
-  },
-  {
-   "medio": "A24",
-   "titulo": "¡Se terminó! El insólito motivo por el que Karina Jelinek dejó de ser \"casi vegana\"",
-   "hora": "14:26",
-   "fecha": "2026-11-06",
+   "titulo": "“¿Gordi, cuento la verdad?”: Ágata Lescano reveló cómo conoció a Marcelo Tinelli hace 17 años",
+   "hora": "12:25",
+   "fecha": "2026-11-27",
    "cebo": 2,
    "rasgos": [
-    "exclamación",
-    "adjetivo exagerado"
+    "pregunta",
+    "intriga"
    ],
    "marcas": [
-    [
-     0,
-     12,
-     "exclamacion"
-    ],
     [
      16,
-     24,
-     "exagera"
+     25,
+     "intriga"
     ]
    ]
   },
   {
-   "medio": "Conclusión",
-   "titulo": "¿Por qué se celebra el Día del Bancario el 6 de noviembre?",
-   "hora": "13:56",
-   "fecha": "2026-11-06",
+   "medio": "El Trece",
+   "titulo": "Vacaciones junto a \"El Niño\": todo lo que tenés que saber antes del verano",
+   "hora": "11:26",
+   "fecha": "2026-11-27",
+   "cebo": 2,
+   "rasgos": [
+    "intriga",
+    "segunda persona"
+   ],
+   "marcas": [
+    [
+     35,
+     41,
+     "intriga"
+    ],
+    [
+     42,
+     47,
+     "segunda_persona"
+    ]
+   ]
+  },
+  {
+   "medio": "Rosario3",
+   "titulo": "La AFA le entregó el trofeo por el Regional 1986 a Belgrano de Córdoba, ¿por qué?",
+   "hora": "08:34",
+   "fecha": "2026-11-27",
    "cebo": 2,
    "rasgos": [
     "pregunta",
@@ -1450,54 +1397,8 @@
    ],
    "marcas": [
     [
-     1,
-     8,
-     "intriga"
-    ]
-   ]
-  },
-  {
-   "medio": "Cadena 3",
-   "titulo": "\"No somos cadetes de nadie\": el cartel por las compras del Cyber Monday que se volvió viral",
-   "hora": "10:12",
-   "fecha": "2026-11-06",
-   "cebo": 2,
-   "rasgos": [
-    "adjetivo exagerado",
-    "intriga"
-   ],
-   "marcas": [
-    [
-     21,
-     26,
-     "intriga"
-    ],
-    [
-     86,
-     91,
-     "exagera"
-    ]
-   ]
-  },
-  {
-   "medio": "Río Negro",
-   "titulo": "Inés Estévez y Germán Palacios en «El hombre inesperado»: todo lo que queremos es ser felices",
-   "hora": "09:22",
-   "fecha": "2026-11-06",
-   "cebo": 2,
-   "rasgos": [
-    "adjetivo exagerado",
-    "intriga"
-   ],
-   "marcas": [
-    [
-     45,
-     55,
-     "exagera"
-    ],
-    [
-     63,
-     69,
+     73,
+     80,
      "intriga"
     ]
    ]
@@ -1505,453 +1406,454 @@
  ],
  "exag_ej": [
   {
-   "medio": "La Nación",
-   "titulo": "Qué hacer si un niño toma lavandina: el error que hay que evitar, según un especialista",
-   "bajada": "El especialista explicó en LN+ cómo actuar ante la ingesta accidental de un producto de limpieza y desmintió una creencia popular: la leche no neutraliza el cloro",
-   "hora": "16:00",
-   "fecha": "2026-11-06"
+   "medio": "La Nueva (Bahía Blanca)",
+   "titulo": "Bahía Blanca lideró el ranking de las ciudades más calurosas del país con 34 grados",
+   "bajada": "El registro se alcanzó este viernes a las 13, según el organismo nacional. Se esperan marcas térmicas de hasta 37 grados para el sábado y 36 para el domingo.",
+   "hora": "14:41",
+   "fecha": "2026-11-27"
   },
   {
-   "medio": "Cadena 3",
-   "titulo": "Intento de usurpación a la Villa Suramericana: una mujer fue condenada por agresión",
-   "bajada": "La pena se cumplirá bajo la modalidad de prisión domiciliaria, debido a que la mujer es madre de una niña de dos años. La detención se produjo el viernes 30 de octubre, alrededor de las 20.",
-   "hora": "15:53",
-   "fecha": "2026-11-06"
+   "medio": "Perfil",
+   "titulo": "Trebucq se rebeló contra el Gobierno: \"La gente la está pasando mal\"",
+   "bajada": "Web de Revista Noticias. Información de todo lo que pasa en Argentina y el mundo. Entender cambia la vida",
+   "hora": "14:17",
+   "fecha": "2026-11-27"
   },
   {
-   "medio": "El Tribuno",
-   "titulo": "Condenaron a un docente en Tartagal por abusar sexualmente de un alumno",
-   "bajada": "El hecho ocurrió en 2021, cuando el hombre, que tiene 63 años, se desempeñaba como profesor de primer año del secundario.",
-   "hora": "15:13",
-   "fecha": "2026-11-06"
+   "medio": "Clarín",
+   "titulo": "Una vuelta por los olivares de Iznalloz: así vota el pueblo andaluz más pobre de España",
+   "bajada": "Las novedades más importantes. Leé las Noticias de Hoy en Clarín. Conocé las Últimas noticias de Argentina y del mundo, información actualizada las 24 horas y en español",
+   "hora": "13:13",
+   "fecha": "2026-11-27"
   },
   {
-   "medio": "Noticias Argentinas",
-   "titulo": "Defensa de Peña sostiene que juicio político es nulo y cuestiona rechazo de su renuncia",
-   "bajada": "De acuerdo con la defensa, al presentar su renuncia como presidente, Peña no puede ser juzgado en juicio político por el Senado.",
-   "hora": "14:55",
-   "fecha": "2026-11-06"
+   "medio": "Municipalidad de Rosario",
+   "titulo": "Pádel: Máster Final en Obsesión",
+   "bajada": "Del sábado 28 de noviembre al miércoles 9 de diciembre se juega el Máster Final de la Copa Rosarina de Pádel.",
+   "hora": "12:45",
+   "fecha": "2026-11-27"
   },
   {
    "medio": "Infocielo",
-   "titulo": "Una marea verde: Palmeiras agotó entradas para la final en Montevideo",
-   "bajada": "Los fanáticos brasileños adquirieron los tickets que se pusieron a la venta durante este viernes. El repaso.",
-   "hora": "14:37",
-   "fecha": "2026-11-06"
+   "titulo": "Nuevo capítulo del desguace ferroviario: desafectaron terrenos, coches y estaciones",
+   "bajada": "El Ministerio de Economía de la Nación apunta a vender inmuebles o material rodante mientras avanza con las privatizaciones.",
+   "hora": "11:39",
+   "fecha": "2026-11-27"
   }
  ],
  "encuadre": {
-  "medios": 10,
-  "notas": 11,
+  "medios": 14,
+  "notas": 15,
   "recortes": [
    {
-    "medio": "Diario Chaco",
-    "titulo": "\"Beautiful morning\", el mensaje socarrón de Cristina Kirchner tras la derrota de Trump",
-    "hora": "11:41",
-    "fecha": "2026-11-04",
+    "medio": "Río Negro",
+    "titulo": "Santiago Maratea cierra su cuenta de Instagram con más de 3 millones de seguidores: “Este es mi último video”",
+    "hora": "22:58",
+    "fecha": "2026-11-24",
     "tono": "p",
     "cebo": 0,
     "demora_min": 0
    },
    {
-    "medio": "Conclusión",
-    "titulo": "“Beautiful morning”: el mensaje de Cristina después de haber anticipado la derrota de Trump",
-    "hora": "11:48",
-    "fecha": "2026-11-04",
-    "tono": "p",
+    "medio": "La Nación",
+    "titulo": "La tajante decisión que tomó Santiago Maratea sobre su cuenta de Instagram: “No quiero ser más influencer”",
+    "hora": "06:54",
+    "fecha": "2026-11-25",
+    "tono": "n",
     "cebo": 0,
-    "demora_min": 6
+    "demora_min": 476
    },
    {
-    "medio": "Noticias Argentinas",
-    "titulo": "La respuesta de Bullrich a Cristina por las elecciones en EE. UU.: “Freedom is beautiful”",
-    "hora": "14:22",
-    "fecha": "2026-11-04",
-    "tono": "p",
+    "medio": "Diario Chaco",
+    "titulo": "\"No quiero ser más influencer\": Santiago Maratea cerró su etapa en Instagram y explicó los motivos",
+    "hora": "08:33",
+    "fecha": "2026-11-25",
+    "tono": "0",
     "cebo": 0,
-    "demora_min": 161
+    "demora_min": 574
+   },
+   {
+    "medio": "TN",
+    "titulo": "Santi Maratea cerró su cuenta de Instagram y se despidió de manera sorpresiva: “No quiero ser más influencer”",
+    "hora": "09:52",
+    "fecha": "2026-11-25",
+    "tono": "n",
+    "cebo": 1,
+    "demora_min": 654
    },
    {
     "medio": "Infobae",
-    "titulo": "“Beautiful morning”, el mensaje de Cristina Kirchner sobre la derrota de Donald Trump",
-    "hora": "14:34",
-    "fecha": "2026-11-04",
-    "tono": "p",
+    "titulo": "Santi Maratea cerró su cuenta de Instagram con más de 3 millones de seguidores y explicó los motivos",
+    "hora": "09:58",
+    "fecha": "2026-11-25",
+    "tono": "0",
     "cebo": 0,
-    "demora_min": 173
+    "demora_min": 660
    },
    {
-    "medio": "Cadena 3",
-    "titulo": "Bullrich le respondió a Cristina por las elecciones en Estados Unidos: \"Freedom is beautiful\"",
-    "hora": "15:20",
-    "fecha": "2026-11-04",
-    "tono": "p",
-    "cebo": 0,
-    "demora_min": 219
-   },
-   {
-    "medio": "El Destape",
-    "titulo": "Patricia Bullrich se burló de que Cristina Kirchner esté presa: \"Freedom is beautiful\"",
-    "hora": "15:47",
-    "fecha": "2026-11-04",
+    "medio": "Rosario3",
+    "titulo": "Santiago Maratea anunció el cierre de su cuenta de Instagram: “No quiero ser más influencer”",
+    "hora": "10:16",
+    "fecha": "2026-11-25",
     "tono": "n",
     "cebo": 0,
-    "demora_min": 246
+    "demora_min": 677
    }
   ],
   "tonos": {
-   "p": 6,
-   "n": 4,
-   "0": 1
+   "n": 7,
+   "0": 7,
+   "p": 1
   },
-  "cebo": 0,
-  "ultimo_min": 824
+  "cebo": 3,
+  "ultimo_min": 1208
  },
  "ejemplo_nlp": {
   "medio": "Infobae",
-  "titulo": "Argentina restringirá vuelos durante la visita papal y refuerza vigilancia militar",
-  "hora": "15:33",
-  "fecha": "2026-11-06",
+  "titulo": "La policía localiza a doce migrantes que vivian de forma ilegal en una casa en Ceuta",
+  "hora": "09:49",
+  "fecha": "2026-11-27",
   "temas": [
-   "Transporte y ciudad"
+   "Seguridad y justicia",
+   "Sociedad y derechos"
   ],
   "entidades": [
-   "Papa León XIV"
+   "Policía"
   ],
   "tono": "n"
  },
  "firma_ej": [
   {
-   "medio": "Infobae",
-   "titulo": "Honduras aprueba 14 de 22 indicadores de la Cuenta del Milenio",
-   "autor": "Pamela Bustillo",
-   "hora": "15:45",
-   "fecha": "2026-11-06"
+   "medio": "La Nación",
+   "titulo": "Puma cierra una fábrica en La Rioja y concentra su producción en la Argentina",
+   "autor": "Laura Ponasso",
+   "hora": "14:51",
+   "fecha": "2026-11-27"
   },
   {
-   "medio": "Perfil",
-   "titulo": "Isabel Macedo reinventó el clásico blazer con un giro fashionista",
-   "autor": "Redacción Caras",
-   "hora": "15:56",
-   "fecha": "2026-11-06"
+   "medio": "Río Negro",
+   "titulo": "River visita a Instituto en busca de un lugar en las semifinales del Clausura",
+   "autor": "Redacción",
+   "hora": "14:52",
+   "fecha": "2026-11-27"
   }
  ],
  "figuras": {
   "figuras": [
+   "Boca",
    "Javier Milei",
    "Papa León XIV",
    "Donald Trump",
-   "Boca",
-   "River",
-   "Lionel Messi"
+   "Selección Argentina",
+   "River"
   ],
   "medios": [
    "Infobae",
-   "Clarín",
    "TN",
    "La Nación",
    "Perfil",
+   "Clarín",
    "Cadena 3",
    "Río Negro"
   ],
   "prom": {
-   "Javier Milei": 41,
-   "Papa León XIV": 13,
-   "Donald Trump": 54,
-   "Boca": 15,
-   "River": 20,
-   "Lionel Messi": 15
+   "Boca": 13,
+   "Javier Milei": 37,
+   "Papa León XIV": 28,
+   "Donald Trump": 39,
+   "Selección Argentina": 17,
+   "River": 18
   },
   "celdas": [
    [
     "Infobae",
-    "Javier Milei",
-    40,
+    "Boca",
+    17,
     161
    ],
    [
     "Infobae",
-    "Papa León XIV",
-    15,
-    376
-   ],
-   [
-    "Infobae",
-    "Donald Trump",
-    53,
-    364
-   ],
-   [
-    "Infobae",
-    "Boca",
-    16,
-    92
-   ],
-   [
-    "Infobae",
-    "River",
-    23,
-    64
-   ],
-   [
-    "Infobae",
-    "Lionel Messi",
-    3,
-    61
-   ],
-   [
-    "Clarín",
     "Javier Milei",
-    41,
-    124
+    36,
+    90
    ],
    [
-    "Clarín",
+    "Infobae",
     "Papa León XIV",
-    12,
-    76
+    27,
+    372
    ],
    [
-    "Clarín",
+    "Infobae",
     "Donald Trump",
-    56,
-    281
+    43,
+    387
    ],
    [
-    "Clarín",
-    "Boca",
-    33,
-    42
+    "Infobae",
+    "Selección Argentina",
+    21,
+    131
    ],
    [
-    "Clarín",
+    "Infobae",
     "River",
-    23,
-    48
-   ],
-   [
-    "Clarín",
-    "Lionel Messi",
-    14,
+    17,
     29
    ],
    [
     "TN",
-    "Javier Milei",
-    34,
-    83
-   ],
-   [
-    "TN",
-    "Papa León XIV",
-    14,
-    74
-   ],
-   [
-    "TN",
-    "Donald Trump",
-    50,
-    44
-   ],
-   [
-    "TN",
     "Boca",
-    10,
-    101
+    11,
+    140
    ],
    [
     "TN",
-    "River",
+    "Javier Milei",
     25,
-    88
-   ],
-   [
-    "TN",
-    "Lionel Messi",
-    17,
-    53
-   ],
-   [
-    "La Nación",
-    "Javier Milei",
-    52,
-    132
-   ],
-   [
-    "La Nación",
-    "Papa León XIV",
-    14,
-    126
-   ],
-   [
-    "La Nación",
-    "Donald Trump",
-    56,
-    91
-   ],
-   [
-    "La Nación",
-    "Boca",
-    11,
-    64
-   ],
-   [
-    "La Nación",
-    "River",
-    11,
-    81
-   ],
-   [
-    "La Nación",
-    "Lionel Messi",
-    7,
-    46
-   ],
-   [
-    "Perfil",
-    "Javier Milei",
-    42,
-    240
-   ],
-   [
-    "Perfil",
-    "Papa León XIV",
-    15,
-    139
-   ],
-   [
-    "Perfil",
-    "Donald Trump",
-    63,
-    101
-   ],
-   [
-    "Perfil",
-    "Boca",
-    28,
-    46
-   ],
-   [
-    "Perfil",
-    "River",
-    23,
-    44
-   ],
-   [
-    "Perfil",
-    "Lionel Messi",
-    15,
-    33
-   ],
-   [
-    "Cadena 3",
-    "Javier Milei",
-    39,
-    62
-   ],
-   [
-    "Cadena 3",
-    "Papa León XIV",
-    9,
-    95
-   ],
-   [
-    "Cadena 3",
-    "Donald Trump",
-    39,
     51
    ],
    [
-    "Cadena 3",
+    "TN",
+    "Papa León XIV",
+    28,
+    29
+   ],
+   [
+    "TN",
+    "Donald Trump",
+    46,
+    26
+   ],
+   [
+    "TN",
+    "Selección Argentina",
+    22,
+    63
+   ],
+   [
+    "TN",
+    "River",
+    19,
+    31
+   ],
+   [
+    "La Nación",
+    "Boca",
+    8,
+    89
+   ],
+   [
+    "La Nación",
+    "Javier Milei",
+    29,
+    87
+   ],
+   [
+    "La Nación",
+    "Papa León XIV",
+    24,
+    50
+   ],
+   [
+    "La Nación",
+    "Donald Trump",
+    48,
+    63
+   ],
+   [
+    "La Nación",
+    "Selección Argentina",
+    19,
+    54
+   ],
+   [
+    "La Nación",
+    "River",
+    27,
+    22
+   ],
+   [
+    "Perfil",
     "Boca",
     12,
     77
    ],
    [
-    "Cadena 3",
-    "River",
-    15,
-    78
+    "Perfil",
+    "Javier Milei",
+    36,
+    208
    ],
    [
-    "Cadena 3",
-    "Lionel Messi",
+    "Perfil",
+    "Papa León XIV",
+    33,
+    76
+   ],
+   [
+    "Perfil",
+    "Donald Trump",
+    27,
+    51
+   ],
+   [
+    "Perfil",
+    "Selección Argentina",
     14,
+    42
+   ],
+   [
+    "Perfil",
+    "River",
+    19,
     21
    ],
    [
-    "Río Negro",
-    "Javier Milei",
-    27,
-    66
-   ],
-   [
-    "Río Negro",
-    "Papa León XIV",
-    15,
+    "Clarín",
+    "Boca",
+    16,
     55
    ],
    [
-    "Río Negro",
+    "Clarín",
+    "Javier Milei",
+    32,
+    76
+   ],
+   [
+    "Clarín",
+    "Papa León XIV",
+    37,
+    27
+   ],
+   [
+    "Clarín",
     "Donald Trump",
-    44,
-    36
+    41,
+    145
+   ],
+   [
+    "Clarín",
+    "Selección Argentina",
+    32,
+    25
+   ],
+   [
+    "Clarín",
+    "River",
+    43,
+    14
+   ],
+   [
+    "Cadena 3",
+    "Boca",
+    11,
+    94
+   ],
+   [
+    "Cadena 3",
+    "Javier Milei",
+    22,
+    18
+   ],
+   [
+    "Cadena 3",
+    "Papa León XIV",
+    17,
+    42
+   ],
+   [
+    "Cadena 3",
+    "Donald Trump",
+    30,
+    37
+   ],
+   [
+    "Cadena 3",
+    "Selección Argentina",
+    19,
+    47
+   ],
+   [
+    "Cadena 3",
+    "River",
+    26,
+    35
    ],
    [
     "Río Negro",
     "Boca",
-    16,
-    38
+    15,
+    53
+   ],
+   [
+    "Río Negro",
+    "Javier Milei",
+    31,
+    58
+   ],
+   [
+    "Río Negro",
+    "Papa León XIV",
+    38,
+    21
+   ],
+   [
+    "Río Negro",
+    "Donald Trump",
+    28,
+    18
+   ],
+   [
+    "Río Negro",
+    "Selección Argentina",
+    17,
+    23
    ],
    [
     "Río Negro",
     "River",
-    14,
-    36
-   ],
-   [
-    "Río Negro",
-    "Lionel Messi",
-    6,
-    17
+    22,
+    18
    ]
   ]
  },
  "sql_demo": [
   [
-   "A24",
-   26.6,
-   43.0
+   "El Trece",
+   29.2,
+   44.4
   ],
   [
-   "El Trece",
-   23.0,
-   40.3
+   "A24",
+   27.9,
+   49.1
   ],
   [
    "C5N",
-   21.5,
-   41.0
+   22.4,
+   47.1
   ],
   [
    "Radio Mitre",
-   20.2,
-   34.3
+   20.1,
+   30.4
   ],
   [
    "El Destape",
-   20.2,
-   43.0
+   19.8,
+   36.3
   ],
   [
-   "Canal 26",
-   17.6,
-   29.3
+   "La Gaceta",
+   19.3,
+   31.4
   ]
  ],
  "explorar": {
-  "notas": 40281,
-  "desde": "2026-10-30",
-  "hasta": "2026-11-06 16:00"
+  "notas": 40923,
+  "desde": "2026-11-20",
+  "hasta": "2026-11-27 14:59"
  }
 }

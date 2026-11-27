@@ -766,14 +766,14 @@ barras($("p9-b"),P.modelos.map((r,i)=>[r[0],r[1],i===0?1:0,String(r[1]).replace(
    '<p class="txt" style="font-size:19px;margin-top:10px"><b>Sobrios</b>: '+esc(sob.slice(0,5).join(", "))+'.</p><p class="epi" style="margin-top:14px">Medición automática con error conocido: sirve para comparar medios, no para juzgar a uno. Todo el histórico.</p>'}
  else h.appendChild(mk("p","epi","Faltan datos para el mapa."))}
 
-/* ===== 15. Tono por medio (30 dias, reparto calibrado) ===== */
-{const L=Object.entries(AGG.med||{}).map(([m,v])=>[m,v.p["30"]]).filter(([m,p])=>p&&p.n>=60&&!OFI(m)).map(([m,p])=>[m,p.t[0]/p.n,p.n]).sort((a,b)=>b[1]-a[1]);
+/* ===== 15. Tono por medio (toda la base, reparto calibrado) ===== */
+{const L=Object.entries(AGG.med||{}).map(([m,v])=>[m,v.p.ret]).filter(([m,p])=>p&&p.n>=60&&!OFI(m)).map(([m,p])=>[m,p.t[0]/p.n,p.n]).sort((a,b)=>b[1]-a[1]);
  if(L.length>=10){const a=L[0],z=L[L.length-1];$("p15-t").textContent="En "+a[0]+", "+fraccion(a[1])+" notas es negativa; en "+z[0]+", "+fraccion(z[1]);
   $("p15-m").textContent="Notas con tono negativo (≈ %), los 5 más y los 5 menos negativos";
   barras($("p15-b"),[...L.slice(0,5).map(r=>[r[0],r[1]*100,1,"≈"+Math.round(r[1]*100)]),"sep",...L.slice(-5).map(r=>[r[0],r[1]*100,0,"≈"+Math.round(r[1]*100)])])}
  const T=P.tono||{},tt=(T.n||0)+(T["0"]||0)+(T.p||0)||1,x=$("p15-x");
  x.innerHTML='<p class="mini">En toda la base</p>'+[["n","Negativo","rojo"],["0","Neutro","grisc"],["p","Positivo","verde"]].map(([k,l,c])=>'<div style="display:flex;align-items:baseline;gap:16px;padding:8px 0;border-bottom:1px solid var(--filete)"><span class="cifra '+c+'" style="font-size:66px;min-width:150px">'+pc((T[k]||0)/tt)+'</span><span class="txt">'+l+"</span></div>").join("")+
-  '<p class="epi" style="margin-top:12px">'+nf(tt)+" notas; tono asignado por el modelo combinado, con las etiquetas manuales cuando existen. Barras: medios con 60 notas o más en 30 días, reparto corregido por calibración.</p>"}
+  '<p class="epi" style="margin-top:12px">'+nf(tt)+" notas; tono asignado por el modelo combinado, con las etiquetas manuales cuando existen. Barras: medios con 60 notas o más en "+(AGG.ret||14)+" días, reparto corregido por calibración.</p>"}
 
 /* ===== 16. Transparencia ===== */
 {const L=S.filter(r=>r.nld>=40).map(r=>[r.m,r.firm/r.nld,r.nld]).sort((a,b)=>b[1]-a[1]);if(L.length){
@@ -888,7 +888,7 @@ const NOTAS=[
 "Exageración: comparamos el tono del título con el de la bajada, que es el resumen escrito por el propio medio. Cebo: rasgos de clickbait, marcados en rojo como haría un corrector. Transparencia: notas firmadas por una persona según el JSON-LD; «Redacción» no cuenta.",
 "Porcentaje de títulos con al menos un recurso de cebo, todo el histórico y medios con 40 notas o más. El titular de esta página se escribe solo con los dos primeros del ranking. A la derecha, los más sobrios.",
 "Cada punto es un medio. Eje horizontal: cebo. Eje vertical: exageración respecto de la propia bajada. Las líneas son las medianas y dividen en cuatro estilos. Es una medición automática con error conocido: sirve para comparar medios, no para juzgar uno.",
-"Proporción estimada de notas negativas por medio en los últimos 30 días, corregida por la calibración del modelo. Los 5 más negativos y los 5 menos. El tono mide el hecho, no la postura del medio: un medio con más policiales tiene más negativas.",
+"Proporción estimada de notas negativas por medio en los últimos "+(P.agg.ret||14)+" días, corregida por la calibración del modelo. Los 5 más negativos y los 5 menos. El tono mide el hecho, no la postura del medio: un medio con más policiales tiene más negativas.",
 "Proporción de notas firmadas por una persona, según el autor declarado en el JSON-LD de cada nota. Medios con 40 notas o más con datos estructurados. A la derecha, los que no firman ninguna.",
 "El sistema agrupa las notas que cuentan lo mismo (TF-IDF y similitud coseno) y muestra el título de cada medio en orden de publicación, con su tono y sus recursos de cebo. Es la misma historia de la página 2. Con esos grupos también medimos quién llega primero.",
 "Matriz medio por figura: porcentaje de notas negativas cuando el medio menciona a esa figura, últimos 7 días. Rojo: más negativo que el promedio de los medios; verde: menos. Solo celdas con 3 notas o más. Con pocos días los valores son ilustrativos: muestran el método.",
