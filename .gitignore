@@ -24,8 +24,8 @@ Thumbs.db
 desktop.ini
 *.lnk
 
-# Copias de trabajo de agentes de Claude Code
-.claude/
+# tema de colores local para el PowerPoint (opcional)
+docs/_fuentes/apply_theme.js
 
 # Archivos temporales y de bloqueo de Office
 ~$*

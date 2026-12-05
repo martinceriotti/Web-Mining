@@ -8,7 +8,7 @@ Trabajo práctico de **Web Mining** · Maestría en Ciencia de Datos · Universi
 
 **Grupo 3:** Martín Ceriotti · Miguel Garrone · Lucía Tamplin · Milagros Terán · **Docentes:** Enrique Fernández · Héctor E. Giorgiutti
 
-**[Abrir el tablero](https://miguegarrone-blip.github.io/Web-Mining/)** · Informe del TP: [PDF](docs/informe-tp.pdf) / [Word](docs/informe-tp.docx) · Presentación **La Tapa**: [en vivo](https://miguegarrone-blip.github.io/Web-Mining/presentacion.html) / [PDF](docs/presentacion-tp.pdf) / [PowerPoint](docs/presentacion-tp.pptx)
+**[Abrir el tablero](https://martinceriotti.github.io/Web-Mining/)** · Informe del TP: [PDF](docs/informe-tp.pdf) / [Word](docs/informe-tp.docx) · Presentación **La Tapa**: [en vivo](https://martinceriotti.github.io/Web-Mining/presentacion.html) / [PDF](docs/presentacion-tp.pdf) / [PowerPoint](docs/presentacion-tp.pptx)
 
 ![Tablero del monitor de medios](docs/_fuentes/img/tablero-resumen.png)
 
@@ -89,7 +89,7 @@ Con el primer día de histórico (24/10/2026, 5.302 notas), que todavía son pre
 
 ## Cómo consultar los datos
 
-- **Tablero:** https://miguegarrone-blip.github.io/Web-Mining/ tiene ocho pestañas: Resumen, Titulares, Por tema, Monitor, Análisis, Cómo titulan, Tendencias y Salud de datos.
+- **Tablero:** https://martinceriotti.github.io/Web-Mining/ tiene ocho pestañas: Resumen, Titulares, Por tema, Monitor, Análisis, Cómo titulan, Tendencias y Salud de datos.
 - **SQL en el navegador:** el botón **Explorar la base (SQL)** abre en [Datasette Lite](https://lite.datasette.io/) los últimos 7 días (`explorar.db`, ~25 MB, tabla `notas`), sin instalar nada. Por ejemplo:
   ```sql
   SELECT medio, ROUND(100*AVG(cebo>=1), 1) AS pct_cebo

@@ -87,8 +87,8 @@ const portada = [
   P("**Docentes:** Enrique Fernández · Héctor E. Giorgiutti"),
   P("**Grupo 3:** Martín Ceriotti · Miguel Garrone · Lucía Tamplin · Milagros Terán"),
   P("**Año:** 2026 · Universidad Austral, Sede Rosario"),
-  P("**Tablero en línea:** https://miguegarrone-blip.github.io/Web-Mining/"),
-  P("**Repositorio:** https://github.com/miguegarrone-blip/Web-Mining"),
+  P("**Tablero en línea:** https://martinceriotti.github.io/Web-Mining/"),
+  P("**Repositorio:** https://github.com/martinceriotti/Web-Mining"),
   new Paragraph({ children: [new PageBreak()] }),
   new Paragraph({ children: [new TextRun({ text: "Contenido", bold: true, size: 32, color: AZUL })], spacing: { after: 200 } }),
   new TableOfContents("Contenido", { hyperlink: true, headingStyleRange: "1-2" }),
@@ -168,7 +168,7 @@ const cuerpo = [
   H2("6.2 Crawler \"bien educado\""),
   P("Las clases plantean que un crawler debe ser respetuoso con los sitios. El sistema lo implementa así:"),
   B("**robots.txt:** antes de descargar una nota se lee el robots.txt de su dominio (una vez por dominio y corrida) y se omite cualquier URL no permitida (`urllib.robotparser`). En las corridas registradas hubo 0 bloqueos."),
-  B("**Identificación:** el User-Agent se declara como bot y enlaza al tablero: `monitor-de-medios/1.0 (+https://miguegarrone-blip.github.io/Web-Mining/)`."),
+  B("**Identificación:** el User-Agent se declara como bot y enlaza al tablero: `monitor-de-medios/1.0 (+https://martinceriotti.github.io/Web-Mining/)`."),
   B("**Límite por dominio:** como máximo 2 pedidos simultáneos a un mismo sitio (un semáforo por dominio), con 12 descargas en paralelo en total."),
   B("**Topes por corrida:** hasta 1.200 notas o 7 minutos; lo pendiente se procesa en la corrida siguiente."),
   B("**Reintentos acotados:** los feeds se reintentan ante errores 429 y 5xx con espera creciente; una nota que falla dos veces no se vuelve a pedir."),
@@ -356,7 +356,7 @@ const cuerpo = [
 
   H1("16. Cómo reproducirlo"),
   ...CODE([
-    "git clone https://github.com/miguegarrone-blip/Web-Mining.git",
+    "git clone https://github.com/martinceriotti/Web-Mining.git",
     "cd Web-Mining/diarios-del-pais",
     "pip install -r requirements.txt",
     "pip install -r requirements-bert.txt  # opcional: BERT",

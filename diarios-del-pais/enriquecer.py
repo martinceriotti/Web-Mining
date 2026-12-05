@@ -19,7 +19,7 @@ TOPE_NOTAS = 1200   # notas por corrida
 TOPE_SEG = 420      # tiempo maximo por corrida
 INTENTOS = 2        # despues de 2 fallos, la nota se deja como esta
 POR_DOMINIO = 2     # pedidos simultaneos maximos a un mismo sitio
-UA = {"User-Agent": "Mozilla/5.0 (compatible; monitor-de-medios/1.0; +https://miguegarrone-blip.github.io/Web-Mining/)",
+UA = {"User-Agent": "Mozilla/5.0 (compatible; monitor-de-medios/1.0; +https://martinceriotti.github.io/Web-Mining/)",
       "Accept-Language": "es-AR,es;q=0.9"}
 
 def limpiar(s, n=500):

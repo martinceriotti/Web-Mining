@@ -21,7 +21,7 @@ import urllib.request
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta
 
-BASE_URL = "https://miguegarrone-blip.github.io/Web-Mining/"
+BASE_URL = "https://martinceriotti.github.io/Web-Mining/"
 AQUI = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(AQUI))
 # dias que guarda la base: se toma de build.py para no desalinearse

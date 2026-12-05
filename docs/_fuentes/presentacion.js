@@ -10,8 +10,7 @@ const fs = require("fs");
 const sharp = require("sharp");
 const pptxgen = require("pptxgenjs");
 
-const APPLY_THEME = process.env.APPLY_THEME ||
-  "C:/Users/SBI/.claude/skills/synced/f4dffbae-5dfb-49d8-819c-bcd5bbdb69f2_aed8e124-858a-4b29-a69c-3fa9ddd3cd98/pptx/scripts/apply_theme.js";
+const APPLY_THEME = process.env.APPLY_THEME || path.join(__dirname, "apply_theme.js");   // opcional: tema de colores
 const D = JSON.parse(fs.readFileSync(path.join(__dirname, "datos.json"), "utf-8"));
 const MET = JSON.parse(fs.readFileSync(path.join(__dirname, "metricas.json"), "utf-8"));
 const IMG = (f) => path.join(__dirname, "img", f);
@@ -747,13 +746,13 @@ const rgb = (h) => [0, 2, 4].map((i) => parseInt(h.substr(i, 2), 16));
   hFilete(s, M, 4.6, 7.4, 0.75);
   T(s, [{ text: "Grupo 3: ", options: { bold: true } }, { text: "Martín Ceriotti · Miguel Garrone · Lucía Tamplin · Milagros Terán" }], { x: M, y: 4.75, w: 7.6, h: 0.65, fontSize: 17 });
   T(s, "Docentes: Enrique Fernández · Héctor E. Giorgiutti", { x: M, y: 5.45, w: 7.6, h: 0.32, fontSize: 15, color: HEX.gris });
-  T(s, [{ text: "CÓDIGO  ", options: { bold: true, color: HEX.gris } }, { text: "github.com/miguegarrone-blip/Web-Mining" }], { x: M, y: 5.95, w: 7.6, h: 0.3, fontFace: F.mono, fontSize: 14 });
+  T(s, [{ text: "CÓDIGO  ", options: { bold: true, color: HEX.gris } }, { text: "github.com/martinceriotti/Web-Mining" }], { x: M, y: 5.95, w: 7.6, h: 0.3, fontFace: F.mono, fontSize: 14 });
   T(s, "UNIVERSIDAD AUSTRAL · SEDE ROSARIO · MAESTRÍA EN CIENCIA DE DATOS · 2026", { x: M, y: 6.4, w: 7.6, h: 0.3, fontFace: F.mono, fontSize: 11, color: HEX.gris, charSpacing: 1 });
   vFilete(s, 8.55, 1.25, 6.85);
   s.addShape(pres.shapes.RECTANGLE, { x: 9.2, y: 1.35, w: 3.5, h: 3.5, fill: { color: "FFFFFF" }, line: { color: HEX.tinta, width: 1 }, objectName: "qr-marco" });
   s.addImage({ path: IMG("qr-tablero.png"), x: 9.35, y: 1.5, w: 3.2, h: 3.2, objectName: "qr", altText: "Código QR al tablero" });
   T(s, "EL TABLERO, EN VIVO", { x: 8.85, y: 5.0, w: 4.2, h: 0.28, fontFace: F.mono, fontSize: 12, bold: true, align: "center", charSpacing: 2, color: HEX.rojo });
-  T(s, "miguegarrone-blip.github.io/Web-Mining", { x: 8.85, y: 5.32, w: 4.2, h: 0.32, fontFace: F.mono, fontSize: 13, align: "center" });
+  T(s, "martinceriotti.github.io/Web-Mining", { x: 8.85, y: 5.32, w: 4.2, h: 0.32, fontFace: F.mono, fontSize: 13, align: "center" });
   T(s, "Se actualiza cada 30 minutos. Funciona en el celular.", { x: 8.85, y: 5.75, w: 4.2, h: 0.6, fontSize: 14, italic: true, color: HEX.gris, align: "center" });
   s.addNotes("Cierre con la invitación a probarlo en vivo: el QR abre el tablero. Preguntas.");
 
