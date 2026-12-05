@@ -6,7 +6,7 @@ titula cada medio**: cuánto exagera, cuánto busca el clic y cuánto firma lo q
 
 Trabajo práctico de **Web Mining** · Maestría en Ciencia de Datos · Universidad Austral, Sede Rosario · 2026.
 
-**Grupo 3:** Martín Ceriotti · Miguel Garrone · Lucía Tamplin · Milagros Terán · **Docentes:** Enrique Fernández · Héctor E. Giorgiutti
+**Autor:** Martín Ceriotti · **Docentes:** Enrique Fernández · Héctor E. Giorgiutti
 
 **[Abrir el tablero](https://martinceriotti.github.io/Web-Mining/)** · Informe del TP: [PDF](docs/informe-tp.pdf) / [Word](docs/informe-tp.docx) · Presentación **La Tapa**: [en vivo](https://martinceriotti.github.io/Web-Mining/presentacion.html) / [PDF](docs/presentacion-tp.pdf) / [PowerPoint](docs/presentacion-tp.pptx)
 

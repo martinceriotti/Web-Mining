@@ -30,7 +30,7 @@ const mezcla = (a, b, t) => [0, 2, 4].map((i) => Math.round(parseInt(a.substr(i,
 const pres = new pptxgen();
 pres.layout = "LAYOUT_WIDE"; // 13,33 x 7,5 pulgadas
 pres.title = "La Tapa: ¿Cómo nos cuentan las noticias?";
-pres.author = "Grupo 3 - Ceriotti, Garrone, Tamplin, Terán";
+pres.author = "Martín Ceriotti";
 pres.subject = "Web Mining - Maestría en Ciencia de Datos - Universidad Austral, Sede Rosario";
 pres.theme = { headFontFace: THEME.headFontFace, bodyFontFace: THEME.bodyFontFace };
 const W = 13.333, M = 0.6, CW = W - 2 * M;
@@ -72,7 +72,7 @@ pres.defineSlideMaster({
     { placeholder: { options: { name: "bajada", type: "body", x: M, y: 2.08, w: CW, h: 0.42, fontFace: F.cuerpo, italic: true, fontSize: 17, color: HEX.gris, margin: 0, valign: "top" }, text: "" } },
     { line: { x: M, y: 7.0, w: CW, h: 0, line: { color: HEX.tinta, width: 0.75 } } },
     { text: { text: "LA TAPA · EL DIARIO QUE LEE A LOS DIARIOS", options: { x: M, y: 7.06, w: 6, h: 0.26, fontFace: F.mono, fontSize: 10, color: HEX.gris, margin: 0, charSpacing: 1 } } },
-    { text: { text: "WEB MINING · GRUPO 3 · UNIVERSIDAD AUSTRAL", options: { x: W - M - 6, y: 7.06, w: 6, h: 0.26, fontFace: F.mono, fontSize: 10, color: HEX.gris, margin: 0, align: "right", charSpacing: 1 } } },
+    { text: { text: "WEB MINING · UNIVERSIDAD AUSTRAL", options: { x: W - M - 6, y: 7.06, w: 6, h: 0.26, fontFace: F.mono, fontSize: 10, color: HEX.gris, margin: 0, align: "right", charSpacing: 1 } } },
   ],
   slideNumber: { x: 2.62, y: 0.37, w: 0.6, h: 0.28, fontFace: F.mono, fontSize: 11, color: HEX.gris, margin: 0, valign: "bottom" },
 });
@@ -245,18 +245,18 @@ const rgb = (h) => [0, 2, 4].map((i) => parseInt(h.substr(i, 2), 16));
   s.addText("¿Cómo nos cuentan las noticias?", { placeholder: "title" });
   s.addText(`Un monitor automático lee ${tot.medios} medios argentinos cada media hora y mide de qué hablan, con qué tono y cómo titulan.`, { placeholder: "bajada" });
   // orejas de la cabecera
-  [[M, ["EDICIÓN ESPECIAL", "Web Mining", "Grupo 3"]], [W - M - 2.25, [`${tot.medios} MEDIOS`, `${fmt(tot.notas)} notas`, "cada 30 minutos"]]].forEach(([x, l], i) => {
+  [[M, ["EDICIÓN ESPECIAL", "Web Mining", "Martín Ceriotti"]], [W - M - 2.25, [`${tot.medios} MEDIOS`, `${fmt(tot.notas)} notas`, "cada 30 minutos"]]].forEach(([x, l], i) => {
     s.addShape(pres.shapes.RECTANGLE, { x, y: 0.42, w: 2.25, h: 1.12, fill: { type: "none" }, line: { color: HEX.tinta, width: 0.75 }, objectName: "oreja-" + i });
     T(s, [{ text: l[0], options: { bold: true, color: i ? HEX.rojo : HEX.tinta, breakLine: true } }, { text: l[1], options: { breakLine: true } }, { text: l[2] }],
       { x: x + 0.1, y: 0.5, w: 2.05, h: 0.96, fontFace: F.mono, fontSize: 12, align: "center", valign: "middle", charSpacing: 1, color: HEX.gris });
   });
   // fecha y edicion entre filetes
   T(s, "ROSARIO, " + FECHA_MAY, { x: M, y: 2.1, w: 4.6, h: 0.28, fontFace: F.mono, fontSize: 11, color: HEX.tinta, charSpacing: 1, valign: "middle" });
-  T(s, "EDICIÓN ESPECIAL · WEB MINING · GRUPO 3", { x: 4.2, y: 2.1, w: 4.95, h: 0.28, fontFace: F.mono, fontSize: 11, bold: true, color: HEX.tinta, charSpacing: 1, align: "center", valign: "middle" });
+  T(s, "EDICIÓN ESPECIAL · WEB MINING · M. CERIOTTI", { x: 4.2, y: 2.1, w: 4.95, h: 0.28, fontFace: F.mono, fontSize: 11, bold: true, color: HEX.tinta, charSpacing: 1, align: "center", valign: "middle" });
   T(s, "AÑO 1 · N.º 1 · PRECIO: UNA PREGUNTA", { x: W - M - 4.0, y: 2.1, w: 4.0, h: 0.28, fontFace: F.mono, fontSize: 11, color: HEX.tinta, charSpacing: 1, align: "right", valign: "middle" });
   // firma
   hFilete(s, M, 5.82, 8.0);
-  T(s, [{ text: "Por Grupo 3: ", options: { bold: true } }, { text: "Martín Ceriotti · Miguel Garrone · Lucía Tamplin · Milagros Terán" }], { x: M, y: 5.92, w: 8.1, h: 0.32, fontSize: 16 });
+  T(s, [{ text: "Por ", options: { bold: true } }, { text: "Martín Ceriotti" }], { x: M, y: 5.92, w: 8.1, h: 0.32, fontSize: 16 });
   T(s, "Docentes: Enrique Fernández · Héctor E. Giorgiutti", { x: M, y: 6.27, w: 8.1, h: 0.3, fontSize: 15, color: HEX.gris });
   T(s, "UNIVERSIDAD AUSTRAL · SEDE ROSARIO · 2026", { x: M, y: 6.62, w: 8.1, h: 0.28, fontFace: F.mono, fontSize: 12, color: HEX.gris, charSpacing: 2 });
   // columna lateral: recortes reales
@@ -744,7 +744,7 @@ const rgb = (h) => [0, 2, 4].map((i) => parseInt(h.substr(i, 2), 16));
   s.addText("Gracias", { placeholder: "title" });
   s.addText("Escaneá el código para abrir el tablero y consultar la base con SQL. ¿Preguntas?", { placeholder: "bajada" });
   hFilete(s, M, 4.6, 7.4, 0.75);
-  T(s, [{ text: "Grupo 3: ", options: { bold: true } }, { text: "Martín Ceriotti · Miguel Garrone · Lucía Tamplin · Milagros Terán" }], { x: M, y: 4.75, w: 7.6, h: 0.65, fontSize: 17 });
+  T(s, [{ text: "Autor: ", options: { bold: true } }, { text: "Martín Ceriotti" }], { x: M, y: 4.75, w: 7.6, h: 0.65, fontSize: 17 });
   T(s, "Docentes: Enrique Fernández · Héctor E. Giorgiutti", { x: M, y: 5.45, w: 7.6, h: 0.32, fontSize: 15, color: HEX.gris });
   T(s, [{ text: "CÓDIGO  ", options: { bold: true, color: HEX.gris } }, { text: "github.com/martinceriotti/Web-Mining" }], { x: M, y: 5.95, w: 7.6, h: 0.3, fontFace: F.mono, fontSize: 14 });
   T(s, "UNIVERSIDAD AUSTRAL · SEDE ROSARIO · MAESTRÍA EN CIENCIA DE DATOS · 2026", { x: M, y: 6.4, w: 7.6, h: 0.3, fontFace: F.mono, fontSize: 11, color: HEX.gris, charSpacing: 1 });
